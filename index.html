@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ajedrez Undertale</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    .cajanegra, .cajablanca {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 100px;
+      height: 100px;
+      border: solid 1px black;
+    }
+
+    .cajanegra {
+      background-color: black;
+    }
+
+    .cajablanca {
+      background-color: white;
+    }
+
+    img {
+      max-width: 80px;
+      max-height: 80px;
+      opacity: 0; /* Inicia con las piezas invisibles */
+      animation: fadeIn 0.5s forwards; /* Aparece con un fade-in */
+    }
+
+    /* Animación fade-in */
+    @keyframes fadeIn {
+      0% {
+        opacity: 0;
+      }
+      100% {
+        opacity: 1;
+      }
+    }
+
+    /* Agregar un retraso incremental a cada pieza para que aparezca en secuencia */
+    .fila1 img:nth-child(1) {
+      animation-delay: 0.1s;
+    }
+    .fila1 img:nth-child(2) {
+      animation-delay: 0.2s;
+    }
+    .fila1 img:nth-child(3) {
+      animation-delay: 0.3s;
+    }
+    .fila1 img:nth-child(4) {
+      animation-delay: 0.4s;
+    }
+    .fila1 img:nth-child(5) {
+      animation-delay: 0.5s;
+    }
+    .fila1 img:nth-child(6) {
+      animation-delay: 0.6s;
+    }
+    .fila1 img:nth-child(7) {
+      animation-delay: 0.7s;
+    }
+    .fila1 img:nth-child(8) {
+      animation-delay: 0.8s;
+    }
+
+    .fila2 img:nth-child(1) {
+      animation-delay: 0.9s;
+    }
+    .fila2 img:nth-child(2) {
+      animation-delay: 1s;
+    }
+    .fila2 img:nth-child(3) {
+      animation-delay: 1.1s;
+    }
+    .fila2 img:nth-child(4) {
+      animation-delay: 1.2s;
+    }
+    .fila2 img:nth-child(5) {
+      animation-delay: 1.3s;
+    }
+    .fila2 img:nth-child(6) {
+      animation-delay: 1.4s;
+    }
+    .fila2 img:nth-child(7) {
+      animation-delay: 1.5s;
+    }
+    .fila2 img:nth-child(8) {
+      animation-delay: 1.6s;
+    }
+
+    /* Fila 7 (Peones blancos) */
+    .fila7 img:nth-child(1) {
+      animation-delay: 1.7s;
+    }
+    .fila7 img:nth-child(2) {
+      animation-delay: 1.8s;
+    }
+    .fila7 img:nth-child(3) {
+      animation-delay: 1.9s;
+    }
+    .fila7 img:nth-child(4) {
+      animation-delay: 2s;
+    }
+    .fila7 img:nth-child(5) {
+      animation-delay: 2.1s;
+    }
+    .fila7 img:nth-child(6) {
+      animation-delay: 2.2s;
+    }
+    .fila7 img:nth-child(7) {
+      animation-delay: 2.3s;
+    }
+    .fila7 img:nth-child(8) {
+      animation-delay: 2.4s;
+    }
+
+    /* Fila 8 (Personajes principales blancos) */
+    .fila8 img:nth-child(1) {
+      animation-delay: 2.5s;
+    }
+    .fila8 img:nth-child(2) {
+      animation-delay: 2.6s;
+    }
+    .fila8 img:nth-child(3) {
+      animation-delay: 2.7s;
+    }
+    .fila8 img:nth-child(4) {
+      animation-delay: 2.8s;
+    }
+    .fila8 img:nth-child(5) {
+      animation-delay: 2.9s;
+    }
+    .fila8 img:nth-child(6) {
+      animation-delay: 3s;
+    }
+    .fila8 img:nth-child(7) {
+      animation-delay: 3.1s;
+    }
+    .fila8 img:nth-child(8) {
+      animation-delay: 3.2s;
+    }
+
+    .tablero {
+      width: 800px;
+      margin: auto;
+    }
+  </style>
+</head>
+<body>
+  <h1 class="text-center my-4">Ajedrez Undertale</h1>
+  <main class="container tablero">
+    <!-- Fila 1: Personajes principales (equipo negro) -->
+    <div class="row fila1">
+      <div class="col cajanegra"><img src="imagenes/asgore.png" alt="Asgore"></div>
+      <div class="col cajablanca"><img src="imagenes/mettaton.png" alt="Mettaton"></div>
+      <div class="col cajanegra"><img src="imagenes/undyne.png" alt="Undyne"></div>
+      <div class="col cajablanca"><img src="imagenes/flowey.png" alt="Flowey"></div>
+      <div class="col cajanegra"><img src="imagenes/chara.png" alt="Chara"></div>
+      <div class="col cajablanca"><img src="imagenes/undyne.png" alt="Undyne"></div>
+      <div class="col cajanegra"><img src="imagenes/mettaton.png" alt="Mettaton"></div>
+      <div class="col cajablanca"><img src="imagenes/asgore.png" alt="Asgore"></div>
+    </div>
+
+    <!-- Fila 2: Personajes secundarios (peones negros) -->
+    <div class="row fila2">
+      <div class="col cajablanca"><img src="imagenes/froggit.png" alt="Froggit"></div>
+      <div class="col cajanegra"><img src="imagenes/froggit.png" alt="Froggit"></div>
+      <div class="col cajablanca"><img src="imagenes/froggit.png" alt="Froggit"></div>
+      <div class="col cajanegra"><img src="imagenes/froggit.png" alt="Froggit"></div>
+      <div class="col cajablanca"><img src="imagenes/froggit.png" alt="Froggit"></div>
+      <div class="col cajanegra"><img src="imagenes/froggit.png" alt="Froggit"></div>
+      <div class="col cajablanca"><img src="imagenes/froggit.png" alt="Froggit"></div>
+      <div class="col cajanegra"><img src="imagenes/froggit.png" alt="Froggit"></div>
+    </div>
+
+    <!-- Fila 3 a 6: Vacías -->
+    <div class="row">
+      <div class="col cajanegra"></div>
+      <div class="col cajablanca"></div>
+      <div class="col cajanegra"></div>
+      <div class="col cajablanca"></div>
+      <div class="col cajanegra"></div>
+      <div class="col cajablanca"></div>
+      <div class="col cajanegra"></div>
+      <div class="col cajablanca"></div>
+    </div>
+
+    <div class="row">
+      <div class="col cajablanca"></div>
+      <div class="col cajanegra"></div>
+      <div class="col cajablanca"></div>
+      <div class="col cajanegra"></div>
+      <div class="col cajablanca"></div>
+      <div class="col cajanegra"></div>
+      <div class="col cajablanca"></div>
+      <div class="col cajanegra"></div>
+    </div>
+
+    <div class="row">
+      <div class="col cajanegra"></div>
+      <div class="col cajablanca"></div>
+      <div class="col cajanegra"></div>
+      <div class="col cajablanca"></div>
+      <div class="col cajanegra"></div>
+      <div class="col cajablanca"></div>
+      <div class="col cajanegra"></div>
+      <div class="col cajablanca"></div>
+    </div>
+
+    <div class="row">
+      <div class="col cajablanca"></div>
+      <div class="col cajanegra"></div>
+      <div class="col cajablanca"></div>
+      <div class="col cajanegra"></div>
+      <div class="col cajablanca"></div>
+      <div class="col cajanegra"></div>
+      <div class="col cajablanca"></div>
+      <div class="col cajanegra"></div>
+    </div>
+
+    <!-- Fila 7: Peones blancos -->
+    <div class="row fila7">
+      <div class="col cajablanca"><img src="imagenes/temmie.png" alt="Temmie"></div>
+      <div class="col cajanegra"><img src="imagenes/temmie.png" alt="Temmie"></div>
+      <div class="col cajablanca"><img src="imagenes/temmie.png" alt="Temmie"></div>
+      <div class="col cajanegra"><img src="imagenes/temmie.png" alt="Temmie"></div>
+      <div class="col cajablanca"><img src="imagenes/temmie.png" alt="Temmie"></div>
+      <div class="col cajanegra"><img src="imagenes/temmie.png" alt="Temmie"></div>
+      <div class="col cajablanca"><img src="imagenes/temmie.png" alt="Temmie"></div>
+      <div class="col cajanegra"><img src="imagenes/temmie.png" alt="Temmie"></div>
+    </div>
+
+    <!-- Fila 8: Personajes principales (equipo blanco) -->
+    <div class="row fila8">
+      <div class="col cajanegra"><img src="imagenes/toriel.png" alt="Toriel"></div>
+      <div class="col cajablanca"><img src="imagenes/papyrus.png" alt="Papyrus"></div>
+      <div class="col cajanegra"><img src="imagenes/sans.png" alt="Sans"></div>
+      <div class="col cajablanca"><img src="imagenes/frisk.png" alt="Frisk"></div>
+      <div class="col cajanegra"><img src="imagenes/alphys.png" alt="Alphys"></div>
+      <div class="col cajablanca"><img src="imagenes/sans.png" alt="Sans"></div>
+      <div class="col cajanegra"><img src="imagenes/papyrus.png" alt="Papyrus"></div>
+      <div class="col cajablanca"><img src="imagenes/toriel.png" alt="Toriel"></div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
